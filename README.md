@@ -1,6 +1,6 @@
 # Aplicație de rezervări pentru pensiune
 
-Aplicație full-stack cu React, API REST Node.js/Express și MySQL. Administrarea include camere, perioade de disponibilitate și rezervări. Rezervările confirmate nu se pot suprapune pentru aceeași cameră; API-ul validează datele și serializează verificarea pe cameră în tranzacții MySQL.
+Aplicație full-stack cu React, API REST Node.js și MySQL. Administrarea include camere, perioade de disponibilitate și rezervări. Rezervările confirmate nu se pot suprapune pentru aceeași cameră; API-ul validează datele și serializează verificarea pe cameră în tranzacții MySQL.
 
 ## Cerințe
 
